@@ -1,10 +1,9 @@
 import type { Metadata } from 'next';
 import './globals.css';
-import BottomNav from '@/components/BottomNav';
 
 export const metadata: Metadata = {
-  title: 'RideFlow - 骑行记录',
-  description: '专业的骑行记录与分享应用',
+  title: 'Leap Dash - 极简像素跳跃游戏',
+  description: '一款简单有趣的跳跃游戏',
 };
 
 export default function RootLayout({
@@ -14,9 +13,8 @@ export default function RootLayout({
 }) {
   return (
     <html lang="zh-CN">
-      <body className="bg-gray-50 min-h-screen">
-        <main className="pb-24">{children}</main>
-        <BottomNav />
+      <body className="bg-white min-h-screen">
+        {children}
       </body>
     </html>
   );
